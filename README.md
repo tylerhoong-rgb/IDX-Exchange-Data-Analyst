@@ -1,7 +1,5 @@
  # IDX Exchange Data Analyst
  
-End-to-end real estate analytics built on California Regional MLS (CRMLS) residential data. The repo covers the full workflow: ingesting raw listing and sold records, cleaning and enriching them, flagging data-quality issues, and preparing a trimmed dataset that powers Tableau market and competitive dashboards and a one-page market intelligence report.
- 
 ## Read Me Table of Contents
 - [Project Overview](#project-overview)
 - [Data](#data)
@@ -14,10 +12,7 @@ End-to-end real estate analytics built on California Regional MLS (CRMLS) reside
  
 ## Project Overview
  
-The project answers questions such as:
-- How are median home prices, days on market, and sold-to-list ratios trending for a given county, city, or ZIP code?
-- How do new listings compare with closed sales?
-- Which agents and brokerages lead the market by volume and units?
+End-to-end real estate analytics built on California Regional MLS (CRMLS) residential data. The repo covers the full workflow: ingesting raw listing and sold records, cleaning and enriching them, flagging data-quality issues, and preparing a trimmed dataset that powers Tableau market and competitive dashboards and a one-page market intelligence report.
  
 ## Data
 | Dataset | Description |
